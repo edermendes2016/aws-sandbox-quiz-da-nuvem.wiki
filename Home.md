@@ -9,10 +9,10 @@ criado como exemplo prático do laboratório **"Ambiente de Sandbox"** do curso 
 |---|---|
 | [Passo a passo](Passo-a-passo) | Como publicar no Sandbox: pela EC2 temporária, pela AWS CLI ou pelo console |
 | [Arquitetura](Arquitetura) | Como as peças conversam, rotas da API e decisões tomadas |
-| [Limitações do Sandbox](Limitacoes-do-Sandbox) | O que o laboratório permite e como o projeto se adapta |
-| [Segurança](Seguranca) | O que é público, validações e cuidados com credenciais |
+| [Limitações do Sandbox](Limitações-do-Sandbox) | O que o laboratório permite e como o projeto se adapta |
+| [Segurança](Segurança) | O que é público, validações e cuidados com credenciais |
 | [Limpeza](Limpeza) | Como apagar os recursos e encerrar o laboratório |
-| [Solução de problemas](Solucao-de-problemas) | Erros comuns e como resolver |
+| [Solução de problemas](Solução-de-problemas) | Erros comuns e como resolver |
 | [Desenvolvimento](Desenvolvimento) | Estrutura do código, testes e como adicionar perguntas |
 
 ## Serviços AWS praticados
